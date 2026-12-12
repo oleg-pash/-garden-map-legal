@@ -266,7 +266,16 @@
         document.getElementById('btn-en').classList.toggle('active', !isUk);
       }
 
-      if (navigator.language && !navigator.language.toLowerCase().startsWith('uk')) {
+      const queryLang = new URLSearchParams(window.location.search)
+        .get('lang')
+        ?.toLowerCase();
+
+      if (queryLang === 'en' || queryLang === 'uk') {
+        setLang(queryLang);
+      } else if (
+        navigator.language &&
+        !navigator.language.toLowerCase().startsWith('uk')
+      ) {
         setLang('en');
       }
     </script>
