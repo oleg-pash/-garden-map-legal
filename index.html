@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GardenMap — Політика конфіденційності / Privacy Policy</title>
+    <style>
+      :root {
+        --bg: #fafbfd;
+        --surface: #ffffff;
+        --border: #eef0f4;
+        --text: #111827;
+        --text-secondary: #4b5563;
+        --muted: #646878;
+        --accent: #1d5ce5;
+        --accent-subtle: rgba(29, 92, 229, 0.09);
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #111214;
+          --surface: #1a1c20;
+          --border: #282c34;
+          --text: #f3f4f6;
+          --text-secondary: #b4bcc8;
+          --muted: #8e95a3;
+          --accent: #3b82f6;
+          --accent-subtle: rgba(59, 130, 246, 0.14);
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+      }
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 24px;
+        flex-wrap: wrap;
+      }
+
+      .brand {
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .lang-switch {
+        display: inline-flex;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 3px;
+        gap: 4px;
+      }
+
+      .lang-btn {
+        border: 0;
+        background: transparent;
+        color: var(--text-secondary);
+        font: inherit;
+        font-size: 13px;
+        font-weight: 500;
+        padding: 6px 12px;
+        border-radius: 7px;
+        cursor: pointer;
+      }
+
+      .lang-btn.active {
+        background: var(--accent-subtle);
+        color: var(--accent);
+        font-weight: 600;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 28px 24px;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 26px;
+        line-height: 1.25;
+      }
+
+      .updated {
+        margin: 0 0 24px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      h2 {
+        margin: 24px 0 8px;
+        font-size: 16px;
+        font-weight: 600;
+      }
+
+      p,
+      ul {
+        margin: 0 0 12px;
+        color: var(--text-secondary);
+        font-size: 15px;
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header class="topbar">
+        <div class="brand">GardenMap</div>
+        <div class="lang-switch" role="tablist" aria-label="Language">
+          <button id="btn-uk" class="lang-btn active" type="button" onclick="setLang('uk')">Українська</button>
+          <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+        </div>
+      </header>
+
+      <article id="content-uk" class="card">
+        <h1>Політика конфіденційності</h1>
+        <p class="updated">Останнє оновлення: 12 грудня 2026 р.</p>
+
+        <p>
+          <strong>GardenMap</strong> — це офлайн-застосунок для обліку та картографування рослин на вашій ділянці.
+          Ми поважаємо вашу приватність і не вимагаємо створення облікового запису.
+        </p>
+
+        <h2>1. Зберігання ваших даних</h2>
+        <p>
+          Усі дані про ділянки, зони, рослини, нотатки та фотографії зберігаються
+          <strong>виключно локально на вашому пристрої</strong> (у локальній базі SQLite та сховищі застосунку).
+          Ми не збираємо, не продаємо і не передаємо вміст вашого саду на сторонні сервери.
+        </p>
+
+        <h2>2. Дозволи пристрою</h2>
+        <ul>
+          <li><strong>Камера та фотогалерея:</strong> використовуються лише тоді, коли ви самі додаєте фото до картки рослини.</li>
+          <li><strong>Файли та експорт:</strong> використовуються лише за вашою дією для експорту або відновлення резервних копій (.csv / .zip).</li>
+        </ul>
+
+        <h2>3. Покупки та підписки (Pro)</h2>
+        <p>
+          Обробка платежів за річну підписку або довічний доступ (Lifetime) здійснюється виключно через
+          <strong>Apple App Store</strong> або <strong>Google Play</strong>. Для перевірки активного статусу Pro може використовуватися сервіс
+          <strong>RevenueCat</strong> із анонімним ідентифікатором пристрою (без передачі даних вашого саду).
+        </p>
+        <p>
+          Якщо ваша Pro-підписка завершиться, <strong>жодні ваші дані, фото чи карти не видаляються</strong> — усі записи залишаються доступними для перегляду, редагування та експорту.
+        </p>
+
+        <h2>4. Діагностика збоїв</h2>
+        <p>
+          Для швидкого виправлення критичних помилок застосунок може надсилати анонімні технічні звіти про збої
+          (версія застосунку, версія ОС, технічний стек помилки) через сервіс моніторингу збоїв (Sentry)
+          без персональних даних і без вмісту вашого саду.
+        </p>
+
+        <h2>5. Видалення даних</h2>
+        <p>
+          Оскільки всі дані зберігаються локально, ви можете видалити окремі рослини чи ділянки в застосунку або повністю очистити всі дані, видаливши застосунок GardenMap із пристрою.
+        </p>
+
+        <h2>6. Контакти</h2>
+        <p>
+          Із будь-якими питаннями щодо конфіденційності або підтримки звертайтеся на
+          <a href="mailto:fruit.forest.ua@gmail.com?subject=GardenMap">fruit.forest.ua@gmail.com</a>.
+        </p>
+      </article>
+
+      <article id="content-en" class="card hidden">
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: December 12, 2026</p>
+
+        <p>
+          <strong>GardenMap</strong> is an offline-first mobile app for mapping and cataloging plants on your plot.
+          We respect your privacy and do not require an account or sign-in.
+        </p>
+
+        <h2>1. Local Data Storage</h2>
+        <p>
+          All garden maps, zones, plant records, notes, and photos are stored
+          <strong>exclusively on your device</strong> (in local SQLite storage and app document storage).
+          We do not collect, sell, or upload your garden data to external servers.
+        </p>
+
+        <h2>2. Device Permissions</h2>
+        <ul>
+          <li><strong>Camera &amp; Photo Library:</strong> accessed only when you choose to attach photos to a plant card.</li>
+          <li><strong>Files &amp; Sharing:</strong> accessed only when you explicitly export or import backups (.csv / .zip).</li>
+        </ul>
+
+        <h2>3. In-App Purchases &amp; Subscriptions (Pro)</h2>
+        <p>
+          Payments for yearly subscriptions or lifetime access are processed securely by
+          <strong>Apple App Store</strong> or <strong>Google Play</strong>. An anonymous device identifier may be used with
+          <strong>RevenueCat</strong> solely to verify your active Pro entitlement (never linked to your garden contents).
+        </p>
+        <p>
+          If your Pro subscription ends, <strong>none of your plants, photos, or maps are ever deleted</strong> — all existing records remain viewable, editable, and exportable.
+        </p>
+
+        <h2>4. Crash Diagnostics</h2>
+        <p>
+          To detect and fix crashes quickly, the app may transmit anonymous technical crash diagnostics
+          (app version, OS version, stack trace) via crash reporting (Sentry) without personal information or garden contents.
+        </p>
+
+        <h2>5. Data Deletion</h2>
+        <p>
+          Because all data lives locally on your device, you can delete individual plants or plots inside the app, or remove all data completely by uninstalling GardenMap.
+        </p>
+
+        <h2>6. Contact</h2>
+        <p>
+          If you have any privacy questions or feedback, please contact us at
+          <a href="mailto:fruit.forest.ua@gmail.com?subject=GardenMap">fruit.forest.ua@gmail.com</a>.
+        </p>
+      </article>
+    </main>
+
+    <script>
+      function setLang(lang) {
+        const isUk = lang === 'uk';
+        document.documentElement.lang = isUk ? 'uk' : 'en';
+        document.getElementById('content-uk').classList.toggle('hidden', !isUk);
+        document.getElementById('content-en').classList.toggle('hidden', isUk);
+        document.getElementById('btn-uk').classList.toggle('active', isUk);
+        document.getElementById('btn-en').classList.toggle('active', !isUk);
+      }
+
+      if (navigator.language && !navigator.language.toLowerCase().startsWith('uk')) {
+        setLang('en');
+      }
+    </script>
+  </body>
+</html>
